@@ -1,0 +1,25 @@
+# Copy to terraform.tfvars and fill in your values
+
+proxmox_url      = "https://192.168.1.10:8006/"
+proxmox_user     = "root@pam"
+proxmox_password = "changeme"
+proxmox_node     = "pve"
+
+template_vm_id = 9000   # ID of your Ubuntu cloud-init template
+
+vm_name      = "openhands"
+cpu_cores    = 4
+memory_mb    = 8192
+disk_size_gb = 40
+datastore_id = "local-lvm"
+
+vm_ip      = "192.168.1.50"
+vm_cidr    = "24"
+vm_gateway = "192.168.1.1"
+
+vm_user              = "ubuntu"
+ssh_public_keys      = ["ssh-ed25519 AAAA... you@host"]
+ssh_private_key_path = "~/.ssh/id_ed25519"
+
+openhands_version = "latest"
+workspace_dir     = "/opt/openhands/workspace"
