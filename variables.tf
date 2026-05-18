@@ -3,14 +3,13 @@ variable "proxmox_url" {
   type        = string
 }
 
-variable "proxmox_user" {
-  description = "Proxmox API user, e.g. root@pam"
+variable "proxmox_token_id" {
+  description = "Proxmox API token ID, e.g. terraform@pve!terraform"
   type        = string
-  default     = "root@pam"
 }
 
-variable "proxmox_password" {
-  description = "Proxmox API password"
+variable "proxmox_token_secret" {
+  description = "Proxmox API token secret (UUID)"
   type        = string
   sensitive   = true
 }
